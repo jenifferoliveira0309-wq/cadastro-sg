@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Cadastro Oficial – Consultora SG Cosméticos</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 40px; background: #fafafa; }
+header { display: flex; align-items: center; gap: 20px; margin-bottom: 30px; }
+img { border-radius: 10px; }
+section { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+a.button { display: inline-block; background: #8b4bff; color: white; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="https://drive.google.com/uc?export=view&id=18OLV-ZGcNRyxYyzVfpm8EqD4bD7euaQs" width="80" height="80" alt="SG Cosméticos">
+  <div>
+    <h1>Cadastro Oficial – Consultora SG Cosméticos</h1>
+    <p>Pedidos são feitos diretamente pelo WhatsApp com a representante SG Jeniffer.</p>
+  </div>
+</header>
+
+<section>
+  <h2>Formulário de Cadastro</h2>
+  <p>Preencha o formulário abaixo para entrar na equipe e começar a vender SG.</p>
+  <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdrlVfaHttMfNNq4XiaDYpWBm52WpgmofYeSjUOfAItATJvKw/viewform?usp=header" target="_blank">Abrir formulário de cadastro</a>
+</section>
+
+</body>
+</html>
